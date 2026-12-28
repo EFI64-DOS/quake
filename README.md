@@ -26,7 +26,7 @@ CMake fetches the revision pinned in [CMakeLists.txt](CMakeLists.txt) into the i
 
 ## License
 
-Original EFI64-DOS contributions use [GPL-2.0-only](LICENSE).
+Original EFI64-DOS contributions use [GPL-2.0-only OR GPL-3.0-or-later](LICENSE).
 
 [erysdren/quakegeneric at 1305210](https://github.com/erysdren/quakegeneric/tree/13052102577c629650cf07a46151a4b6e1b19c3c) · GPL version 2
 
