@@ -4,7 +4,7 @@ The [platform adapter](src/quakegeneric_efi64dos.c) handles indexed-color frameb
 
 ## Build with the EFI64-DOS SDK
 
-With the [EFI64-DOS SDK](https://github.com/EFI64-DOS/system#install-the-userland-sdk) and matching target Newlib installed on Apple Silicon macOS, you can build this repository independently. Run these commands from `quake/`.
+With the [EFI64-DOS SDK](https://github.com/EFI64-DOS/system#install-the-userland-sdk) installed on Apple Silicon macOS, you can build this repository independently. Run these commands from `quake/`.
 
 ```sh
 cmake -S . -B build -G Ninja \

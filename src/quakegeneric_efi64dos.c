@@ -9,7 +9,7 @@
 #include <stdlib.h>
 #include <stdint.h>
 #include <time.h>
-#include <sys/unistd.h>
+#include <unistd.h>
 
 #include "quakegeneric.h"
 #include "quakekeys.h"
