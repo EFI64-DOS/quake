@@ -1,0 +1,3 @@
+config QUAKE
+    bool "QuakeGeneric"
+    default y if DESKTOP
