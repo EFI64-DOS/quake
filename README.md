@@ -1,4 +1,6 @@
-# EFI64-DOS QuakeGeneric adapter
+# EFI64-DOS QuakeGeneric fork
+
+This is an EFI64-DOS fork of [erysdren/quakegeneric](https://github.com/erysdren/quakegeneric), based on upstream commit `13052102577c629650cf07a46151a4b6e1b19c3c`. The engine sources are included in this repository under `source/`, alongside the EFI64-DOS platform adapter. Upstream's original README is preserved in [README.upstream.md](README.upstream.md). This fork can be cloned and built without fetching QuakeGeneric separately.
 
 The [platform adapter](src/quakegeneric_efi64dos.c) handles indexed-color framebuffer conversion, timing and keyboard events. Supply your own compatible game files in the guest’s `id1/` directory.
 
@@ -22,7 +24,7 @@ cmake -S system -B cmake-build-debug -G Ninja \
 cmake --build cmake-build-debug --target QUAKE.EXE -j4
 ```
 
-CMake fetches the revision pinned in [CMakeLists.txt](CMakeLists.txt) into the ignored `upstream/` directory. Existing checkouts are preserved.
+The build uses the vendored `source/` tree.
 
 ## License
 

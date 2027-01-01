@@ -9,13 +9,12 @@ if(CMAKE_SOURCE_DIR STREQUAL CMAKE_CURRENT_SOURCE_DIR)
     endif()
 endif()
 
-prepare_source(quakegeneric erysdren/quakegeneric 13052102577c629650cf07a46151a4b6e1b19c3c source/quakegeneric.c)
-file(GLOB QUAKE_SOURCES CONFIGURE_DEPENDS "upstream/source/*.c")
+file(GLOB QUAKE_SOURCES CONFIGURE_DEPENDS "source/*.c")
 list(FILTER QUAKE_SOURCES EXCLUDE REGEX "/quakegeneric_.*[.]c$")
 add_executable(QUAKE.EXE src/quakegeneric_efi64dos.c ${QUAKE_SOURCES})
 target_link_libraries(QUAKE.EXE PRIVATE EFI64DOS::runtime)
 target_compile_definitions(QUAKE.EXE PRIVATE EFI64DOS_HEAP_SIZE=16777216)
-target_include_directories(QUAKE.EXE PRIVATE upstream/source)
+target_include_directories(QUAKE.EXE PRIVATE source)
 # R_RenderView and R_EdgeDrawing nest large software-renderer work arrays.
 # Their combined frames alone exceed the kernel's default 256 KiB stack.
 target_link_options(QUAKE.EXE PRIVATE --stack 1048576)
